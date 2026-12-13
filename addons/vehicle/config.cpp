@@ -16,7 +16,7 @@ class CfgPatches {
         // locks to, and its tool handling; ace_vehiclelock the lock actions that
         // are swapped at postInit.
         requiredAddons[] = {"A3_Ui_F", "tlbi_main", "tlbi_defusal", "tlbi_lockpick", "cba_main", "ace_common", "ace_interact_menu", "ace_interaction", "ace_vehiclelock"};
-        version = VERSION_STR;
+        version = QUOTE(VERSION_STR);
         versionStr = QUOTE(VERSION_STR);
         versionAr[] = {VERSION_AR};
         skipWhenMissingDependencies = 1;

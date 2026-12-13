@@ -13,7 +13,7 @@ class CfgPatches {
         weapons[] = {};
         requiredVersion = 2.02;
         requiredAddons[] = {"tlbi_main", "cba_main", "ace_explosives", "ace_interact_menu", "A3_Modules_F"};
-        version = VERSION_STR;
+        version = QUOTE(VERSION_STR);
         versionStr = QUOTE(VERSION_STR);
         versionAr[] = {VERSION_AR};
         skipWhenMissingDependencies = 1;

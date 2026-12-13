@@ -15,7 +15,7 @@ class CfgPatches {
         // tlbi_defusal provides the shared control styles, chrome textures and
         // module helpers; A3_Ui_F the controls group the board is built in.
         requiredAddons[] = {"A3_Ui_F", "A3_Modules_F", "tlbi_main", "tlbi_defusal", "cba_main","ace_common", "ace_interact_menu", "ace_interaction"};
-        version = VERSION_STR;
+        version = QUOTE(VERSION_STR);
         versionStr = QUOTE(VERSION_STR);
         versionAr[] = {VERSION_AR};
         skipWhenMissingDependencies = 1;

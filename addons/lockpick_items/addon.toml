@@ -1,0 +1,3 @@
+# Evaluate __has_include on the player's machine when Arma loads the mod.
+[rapify]
+enabled = false

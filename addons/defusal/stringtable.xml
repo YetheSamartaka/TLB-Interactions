@@ -616,6 +616,18 @@
             <Key ID="STR_tlbi_hybrid_set_timeScale_desc">
                 <English>Multiplies every hybrid bar: ACE's defuse and vehicle lockpick times, and the door and hotwire bars below. 2 is twice as long, which makes working the board worth more.</English>
             </Key>
+            <Key ID="STR_tlbi_hybrid_set_iedTimeScale">
+                <English>IED bar time multiplier</English>
+            </Key>
+            <Key ID="STR_tlbi_hybrid_set_iedTimeScale_desc">
+                <English>Scales the hybrid bar on IED boards only. This combines with the global Bar time multiplier. 2 makes the IED bar take twice as long.</English>
+            </Key>
+            <Key ID="STR_tlbi_hybrid_set_mineTimeScale">
+                <English>Mine bar time multiplier</English>
+            </Key>
+            <Key ID="STR_tlbi_hybrid_set_mineTimeScale_desc">
+                <English>Scales the hybrid bar on mine boards only. This combines with the global Bar time multiplier. 2 makes the mine bar take twice as long.</English>
+            </Key>
             <Key ID="STR_tlbi_hybrid_set_doorTime">
                 <English>Door lock bar (s)</English>
             </Key>

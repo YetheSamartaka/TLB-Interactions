@@ -14,7 +14,7 @@ class CfgPatches {
         weapons[] = {};
         requiredVersion = 2.02;
         requiredAddons[] = {"cba_main"};
-        version = VERSION_STR;
+        version = QUOTE(VERSION_STR);
         versionStr = QUOTE(VERSION_STR);
         versionAr[] = {VERSION_AR};
         skipWhenMissingDependencies = 1;

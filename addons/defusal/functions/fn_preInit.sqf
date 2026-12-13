@@ -37,6 +37,8 @@ tlbi_defusal_branchChance = 0.3;
 tlbi_defusal_tripIndoorGrass = true;
 tlbi_hybrid_enabled = false;
 tlbi_hybrid_timeScale = 1;
+tlbi_hybrid_iedTimeScale = 1;
+tlbi_hybrid_mineTimeScale = 1;
 tlbi_hybrid_doorTime = 10;
 tlbi_hybrid_hotwireTime = 30;
 
@@ -262,8 +264,7 @@ tlbi_defusal_palette = [
 ] call CBA_fnc_addSetting;
 
 // --- Hybrid mode ------------------------------------------------------------
-// Every board reads these, not only defusal: this addon is the one the
-// lockpicking and vehicle boards already build on (fn_hybridBar).
+// Register settings for all boards here because they share fn_hybridBar.
 #define HYBRID_CATEGORY ["$STR_tlbi_settings_category", "$STR_tlbi_hybrid_settings_sub"]
 
 [
@@ -275,6 +276,18 @@ tlbi_defusal_palette = [
 [
     "tlbi_hybrid_timeScale", "SLIDER",
     ["$STR_tlbi_hybrid_set_timeScale", "$STR_tlbi_hybrid_set_timeScale_desc"],
+    HYBRID_CATEGORY, [0.25, 10, 1, 2], 1
+] call CBA_fnc_addSetting;
+
+[
+    "tlbi_hybrid_iedTimeScale", "SLIDER",
+    ["$STR_tlbi_hybrid_set_iedTimeScale", "$STR_tlbi_hybrid_set_iedTimeScale_desc"],
+    HYBRID_CATEGORY, [0.25, 10, 1, 2], 1
+] call CBA_fnc_addSetting;
+
+[
+    "tlbi_hybrid_mineTimeScale", "SLIDER",
+    ["$STR_tlbi_hybrid_set_mineTimeScale", "$STR_tlbi_hybrid_set_mineTimeScale_desc"],
     HYBRID_CATEGORY, [0.25, 10, 1, 2], 1
 ] call CBA_fnc_addSetting;
 

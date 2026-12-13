@@ -1,0 +1,15 @@
+name = "TLB Interactions"
+prefix = "tlbi"
+mainprefix = ""
+author = "TLB MilSim"
+
+[files]
+include = ["README.md"]
+exclude = ["**/*.md", "**/*.bak", "**/*.psd", "**/*.tmp", "**/Thumbs.db"]
+
+[version]
+git_hash = 0
+
+[lints.sqf]
+# fn_doorRun deliberately binds `this` for building UserActions.
+reasign_reserved_variable = "Warning"

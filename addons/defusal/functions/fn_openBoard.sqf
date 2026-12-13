@@ -152,17 +152,17 @@ _display displayAddEventHandler ["KeyUp", {
 
 [] call tlbi_defusal_fnc_refreshBoard;
 
-// Hybrid mode: ACE's own defuse bar runs underneath, for as long as ACE would
-// take - 5 s or the ammo's ace_explosives_defuseTime, half as long again for a
-// non-specialist - and finishing on it ends the way ACE's bar ends.
+// Hybrid mode uses ACE's defuse time as the base, applies the IED or mine
+// multiplier, and finishes the way ACE's bar does.
 if (tlbi_hybrid_enabled) then {
     private _time = [configOf _explosive >> "ace_explosives_defuseTime", "NUMBER", 5] call CBA_fnc_getConfigEntry;
     if (!(_unit call ace_common_fnc_isEOD) && {missionNamespace getVariable ["ace_explosives_punishNonSpecialists", true]}) then {
         _time = _time * 1.5;
     };
+    private _timeScale = [tlbi_hybrid_iedTimeScale, tlbi_hybrid_mineTimeScale, 1] select _kind;
 
     [
-        _display, _time, localize "STR_ACE_Explosives_DefusingExplosive",
+        _display, _time * _timeScale, localize "STR_ACE_Explosives_DefusingExplosive",
         {
             // A cut, a reading or a prod under way resolves first. A pin being
             // seated is not committed - letting go is safe - so it never holds

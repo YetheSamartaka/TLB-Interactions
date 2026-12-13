@@ -244,12 +244,15 @@ completes the job the way the stock bar would have. Off by default.
 | Setting | Variable | Default | Range | Effect |
 | --- | --- | --- | --- | --- |
 | Hybrid mode | `tlbi_hybrid_enabled` | off | on / off | Every board runs a bar underneath it, with a **FINISH** button that lights up when the bar is full. |
-| Bar time multiplier | `tlbi_hybrid_timeScale` | 1 | 0.25 to 10 | Multiplies every bar below. ACE's defuse bar is only 5 to 7.5 s, so raise this to make working the board worth more. |
+| Bar time multiplier | `tlbi_hybrid_timeScale` | 1 | 0.25 to 10 | Multiplies every hybrid bar. |
+| IED bar time multiplier | `tlbi_hybrid_iedTimeScale` | 1 | 0.25 to 10 | Multiplies the hybrid bar on IED boards only. |
+| Mine bar time multiplier | `tlbi_hybrid_mineTimeScale` | 1 | 0.25 to 10 | Multiplies the hybrid bar on mine boards only. |
 | Door lock bar (s) | `tlbi_hybrid_doorTime` | 10 | 1 to 120 | Bar time for picking a civilian door. Military doors take ×1.5, reinforced ×2. |
 | Hotwire bar (s) | `tlbi_hybrid_hotwireTime` | 30 | 5 to 300 | Bar time for hotwiring a civilian vehicle. Service vehicles take ×1.5, armour and aircraft ×2. |
 
-Where each bar's time comes from, and what **FINISH** does. Every time is then
-multiplied by *Bar time multiplier*.
+Every base time below is multiplied by the global *Bar time multiplier*. IED
+and mine boards also apply their own multipliers. Keep the global multiplier at
+1 to tune IEDs and mines independently from the other boards.
 
 | Board | Bar time | FINISH |
 | --- | --- | --- |

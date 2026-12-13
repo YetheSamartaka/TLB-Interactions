@@ -1,6 +1,8 @@
 # Build output
 /build/
 /release/
+/.hemttout/
+/.hemttprivatekey
 
 # Steam Workshop gallery slides, uploaded to Steam rather than kept in the repo
 /workshop/

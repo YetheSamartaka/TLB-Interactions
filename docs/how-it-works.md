@@ -342,7 +342,7 @@ busy check and a finish:
 
 | Board | Called from | Bar time | Busy while | Finish |
 | --- | --- | --- | --- | --- |
-| Defusal | `fn_openBoard` | ACE's formula from `ace_explosives_fnc_startDefuse` | a timed action runs (`tlbi_defusal_busy` but not `tlbi_defusal_pinning`) | `fn_succeed` with its *stock* flag, which hands over to `ace_explosives_fnc_defuseExplosive` so ACE rolls its explode-on-defuse chance |
+| Defusal | `fn_openBoard` | ACE's formula from `ace_explosives_fnc_startDefuse`, scaled by the IED or mine multiplier for those boards | a timed action runs (`tlbi_defusal_busy` but not `tlbi_defusal_pinning`) | `fn_succeed` with its *stock* flag, which hands over to `ace_explosives_fnc_defuseExplosive` so ACE rolls its explode-on-defuse chance |
 | Lock, door | `tlbi_lockpick_fnc_start` | *Door lock bar* × door class | never | `tlbi_lockpick_fnc_finish` |
 | Lock, vehicle | `tlbi_vehicle_fnc_pick`, as `fn_start`'s tenth argument | `ace_vehiclelock_lockpickStrength` or ACE's default | never | `tlbi_lockpick_fnc_finish` |
 | Hotwire | `fn_hotwireStart` | *Hotwire bar* × vehicle class | `fn_hotwireRun` runs (the state's `busy`) | `fn_hotwireFinish` |
